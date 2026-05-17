@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Inscription Formation</title>
+    </head>
+    <body>
+        <header>
+          <h1>Inscription à la Formation</h1>
+          <p>Remplissez le formulaire ci-dessous pour vous inscrire.</p>
+        </header>
+        <main>
+        <form id="formInscription">
+        <!-- Pour le Groupe 1 -->
+            <fieldset>
+                <legend>Informations personnelles</legend>
+                <label for="civilite">*Civilité :</label>
+                <select id="civilite" name="civilite" required>
+                    <option value="">Choisir</option>
+                    <option value="M.">M.</option>
+                    <option value="Mme">Mme</option>
+                    <option value="Autre">Autre</option>
+                </select>
+                <br>
+                <label for="nom">*Nom :</label>
+                <input type="text" id="nom" name="nom" placeholder="CAYEMITTE" required>
+                <br>
+                <label for="prenom">*Prénom :</label>
+                <input type="text" id="prenom" name="prenom" placeholder="Carl Rooster" required>
+                <br>
+                <label for="dateNaissance">*Date de naissance :</label>
+                <input type="date" id="dateNaissance" name="dateNaissance" required>
+            </fieldset>
+            <br>
+            <!-- Pour le Groupe 2 -->
+            <fieldset>
+                <legend>Coordonnées</legend>
+                <label for="email">*Adresse e-mail :</label>
+                <input type="email" id="email" name="email" placeholder="cayemittecarlrooster@gmail.com" required>
+                <br>
+                <label for="telephone">*Téléphone :</label>
+                <input 
+                    type="text"
+                    id="telephone"
+                    name="telephone"
+                    pattern="\+509[0-9]{8}"
+                    placeholder="+509 41 86 50 39"
+                    required>
+                <br>
+                <label for="ville">*Ville :</label>
+                <input type="text" id="ville" name="ville" placeholder="Cayes" required>
+                <br>
+                <label for="pays">*Pays :</label>
+                <select id="pays" name="pays" required>
+                    <option value="Haiti">Haïti</option>
+                    <option value="Russie">Russie</option>
+                    <option value="Canada">Canada</option>
+                    <option value="Etats-Unis">États-Unis</option>
+                    <option value="Allemagne">Allemagne</option>
+                    <option value="France">France</option>
+                    <option value="Autre">Autre</option>
+                </select>
+            </fieldset>
+            <br>
+            <!-- Pour le Groupe 3 -->
+            <fieldset>
+                <legend>Formation</legend>
+                <label for="formation">*Formation choisie :</label>
+                <select id="formation" name="formation" required>
+                    <option value="">Sélectionner une formation</option>
+                    <option value="html-css">HTML / CSS</option>
+                    <option value="javascript">JavaScript</option>
+                    <option value="react">React</option>
+                    <option value="pack-complet">Pack complet</option>
+                </select>
+                <br>
+                <p>*Niveau actuel :</p>
+                <input type="radio" id="debutant" name="niveau" value="debutant" required>
+                <label for="debutant">Débutant</label>
+                <input type="radio" id="intermediaire" name="niveau" value="intermediaire">
+                <label for="intermediaire">Intermédiaire</label>
+                <input type="radio" id="avance" name="niveau" value="avance">
+                <label for="avance">Avancé</label>
+                <br>
+                <label for="dateDebut">Date de début souhaitée :</label>
+                <input type="date" id="dateDebut" name="dateDebut">
+                <br>
+                <label for="motivation">Motivation :</label>
+                <br>
+                <textarea 
+                    name="motivation" 
+                    rows="10" 
+                    cols="50"
+                    maxlength="500"
+                    placeholder="Écrivez votre message ici...">
+                </textarea>
+            </fieldset>
+            <br>
+            <!-- Pour le Groupe 4 -->
+            <fieldset>
+                <legend>Options</legend>
+                <p>*Modalité :</p>
+                <input type="radio" id="presentiel" name="modalite" value="presentiel" required>
+                <label for="presentiel">Présentiel</label>
+                <input type="radio" id="enligne" name="modalite" value="en-ligne">
+                <label for="enligne">En ligne</label>
+                <input type="radio" id="hybride" name="modalite" value="hybride">
+                <label for="hybride">Hybride</label>
+                <br>
+                <p>Horaires préférés :</p>
+                <input type="checkbox" id="matin" name="horaires" value="matin">
+                <label for="matin">Matin</label>
+                <input type="checkbox" id="apresmidi" name="horaires" value="apres-midi">
+                <label for="apresmidi">Après-midi</label>
+                <input type="checkbox" id="soir" name="horaires" value="soir">
+                <label for="soir">Soir</label>
+                <br>
+                <input type="checkbox" id="newsletter" name="newsletter" value="oui">
+                <label for="newsletter">Recevoir la newsletter</label>
+            </fieldset>
+            <br>
+            <!-- Pour le Groupe 5 -->
+            <fieldset>
+                <legend>Validation</legend>
+                <input type="checkbox" id="conditions" name="conditions" required>
+                <label for="conditions">
+                    *J'accepte les conditions générales
+                </label>
+            <br>
+            <!-- Les Boutons -->
+            <button type="reset">Effacer</button>
+            <button type="submit">Valider mon inscription</button>
+            </fieldset>
+        </form>
+    </main>
+    </body>
+</html>
